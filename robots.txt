@@ -1,1 +1,5 @@
-User-agent: *\nAllow: /\n\nSitemap: https://grillaya.in/sitemap.xml\n
+
+User-agent: *
+Allow: /
+
+Sitemap: https://grillaya.in/sitemap.xml
