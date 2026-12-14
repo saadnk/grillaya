@@ -1,185 +1,377 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Basic HTML settings -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
+  <!-- Google SEO -->
   <title>Grillaya – Arabic Restaurant in Thodupuzha, Kerala</title>
-  <meta name="description" content="Grillaya is an Arabic restaurant in Thodupuzha, Kerala. Enjoy mandi, grilled chicken, shawaya and more. Dine-in, takeaway and home delivery. Call 8086 39 3838.">
+
+  <meta name="description"
+    content="Grillaya is an Arabic restaurant in Thodupuzha, Kerala. Enjoy delicious mandi, grilled chicken, shawaya and more. Dine-in, takeaway and home delivery. Call 8086 39 3838.">
+
   <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+
   <link rel="canonical" href="https://grillaya.in/">
 
-  <!-- Official Grillaya favicon and app icons -->
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <!-- Official Grillaya Favicon -->
+  <link rel="icon" type="image/png" sizes="48x48"
+    href="https://grillaya.in/favicon-48.png">
 
+  <link rel="icon" type="image/png" sizes="96x96"
+    href="https://grillaya.in/favicon-96.png">
+
+  <link rel="shortcut icon"
+    href="https://grillaya.in/favicon.ico">
+
+  <link rel="apple-touch-icon" sizes="180x180"
+    href="https://grillaya.in/apple-touch-icon.png">
+
+  <!-- Browser theme -->
   <meta name="theme-color" content="#000000">
   <meta name="author" content="Grillaya">
 
-  <!-- Social sharing -->
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Grillaya">
-  <meta property="og:title" content="Grillaya – Arabic Restaurant in Thodupuzha">
-  <meta property="og:description" content="Enjoy elevated flavour at Grillaya, Thodupuzha. Dine-in, takeaway and home delivery.">
-  <meta property="og:url" content="https://grillaya.in/">
-  <meta property="og:image" content="https://grillaya.in/grillaya-social.png">
 
+  <meta property="og:title"
+    content="Grillaya – Arabic Restaurant in Thodupuzha, Kerala">
+
+  <meta property="og:description"
+    content="Experience elevated flavour at Grillaya, Thodupuzha. Dine-in, takeaway and home delivery.">
+
+  <meta property="og:url"
+    content="https://grillaya.in/">
+
+  <meta property="og:image"
+    content="https://grillaya.in/grillaya-social.png">
+
+  <meta property="og:image:alt"
+    content="Official Grillaya restaurant logo">
+
+  <!-- Twitter Sharing -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title"
+    content="Grillaya – Arabic Restaurant in Thodupuzha">
+  <meta name="twitter:description"
+    content="Experience elevated flavour at Grillaya, Thodupuzha.">
+  <meta name="twitter:image"
+    content="https://grillaya.in/grillaya-social.png">
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Montserrat:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Restaurant structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Grillaya",
+    "url": "https://grillaya.in/",
+    "logo": "https://grillaya.in/grillaya-logo.png",
+    "image": "https://grillaya.in/grillaya-social.png",
+    "description": "Arabic restaurant in Thodupuzha, Kerala.",
+    "telephone": "+918086393838",
+    "servesCuisine": "Arabic",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Thodupuzha",
+      "addressRegion": "Kerala",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://instagram.com/grillaya.in"
+    ]
+  }
+  </script>
+
+  <!-- Website Styles -->
   <style>
+
     :root {
-      --bg: #000;
+      --bg: #000000;
       --text: #f4f1ea;
       --muted: #8f8b82;
       --gold: #c9a45c;
       --line: rgba(201,164,92,.35);
     }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-    html, body { min-height: 100%; }
+    html,
+    body {
+      min-height: 100%;
+    }
 
     body {
       min-height: 100vh;
       min-height: 100svh;
+
       font-family: 'Montserrat', system-ui, sans-serif;
+
       background: var(--bg);
       color: var(--text);
+
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
+
       text-align: center;
-      padding: max(32px, env(safe-area-inset-top)) 24px max(32px, env(safe-area-inset-bottom));
-      background-image: radial-gradient(ellipse 55% 40% at 50% 38%, rgba(201,164,92,.09), transparent 70%);
+
+      padding:
+        max(32px, env(safe-area-inset-top))
+        24px
+        max(32px, env(safe-area-inset-bottom));
+
+      background-image:
+        radial-gradient(
+          ellipse 55% 40% at 50% 38%,
+          rgba(201,164,92,.09),
+          transparent 70%
+        );
+
       -webkit-font-smoothing: antialiased;
     }
 
-    main { width: 100%; max-width: 460px; }
+    main {
+      width: 100%;
+      max-width: 460px;
+    }
+
+    /* Official Grillaya Logo */
 
     .brand-logo {
       display: block;
+
       width: min(100%, 390px);
       height: auto;
+
       margin: 0 auto;
     }
+
+    /* Decorative Line */
 
     .line {
       height: 1px;
       width: 72px;
+
       margin: 38px auto;
+
       background: var(--gold);
+
       transform-origin: center;
-      animation: draw 1.4s cubic-bezier(.2,.7,.2,1) both;
+
+      animation:
+        draw 1.4s cubic-bezier(.2,.7,.2,1) both;
     }
 
     @keyframes draw {
-      from { transform: scaleX(0); opacity: 0; }
-      to { transform: scaleX(1); opacity: 1; }
+      from {
+        transform: scaleX(0);
+        opacity: 0;
+      }
+
+      to {
+        transform: scaleX(1);
+        opacity: 1;
+      }
     }
+
+    /* Heading */
 
     h1 {
       font-family: 'Cinzel', serif;
+
       font-weight: 500;
       font-size: 1.5rem;
+
       letter-spacing: .06em;
+
       margin-bottom: 16px;
     }
+
+    /* Description */
 
     p.msg {
       font-size: .92rem;
       line-height: 1.85;
+
       font-weight: 300;
+
       color: var(--muted);
+
       max-width: 360px;
+
       margin: 0 auto;
     }
 
+    /* Call Button */
+
     .call {
       display: inline-block;
+
       margin-top: 36px;
+
       padding: 16px 40px;
+
       background: var(--gold);
       color: #120e06;
+
       font-size: .88rem;
       font-weight: 500;
+
       letter-spacing: .1em;
+
       text-decoration: none;
+
       border-radius: 2px;
-      transition: background .25s, box-shadow .25s;
+
+      transition:
+        background .25s,
+        box-shadow .25s;
     }
 
     .call:hover {
       background: #e0c387;
-      box-shadow: 0 10px 30px rgba(201,164,92,.25);
+
+      box-shadow:
+        0 10px 30px rgba(201,164,92,.25);
     }
+
+    /* Instagram */
 
     .social {
       display: block;
+
       margin: 22px auto 0;
+
       width: max-content;
+
       font-size: .82rem;
       letter-spacing: .06em;
+
       color: var(--muted);
+
       text-decoration: none;
+
       border-bottom: 1px solid transparent;
+
       padding-bottom: 2px;
-      transition: color .25s, border-color .25s;
+
+      transition:
+        color .25s,
+        border-color .25s;
     }
 
-    .social:hover { color: var(--text); border-color: var(--line); }
-    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .social:hover {
+      color: var(--text);
+      border-color: var(--line);
+    }
+
+    /* Accessibility */
+
+    a:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    /* Footer */
 
     footer {
       margin-top: 58px;
+
       font-size: .72rem;
       letter-spacing: .06em;
+
       color: rgba(244,241,234,.35);
+
       line-height: 1.8;
     }
 
+    /* Mobile */
+
     @media (max-width: 380px) {
-      .call { padding: 15px 30px; }
+
+      .call {
+        padding: 15px 30px;
+      }
+
     }
 
+    /* Reduced Motion */
+
     @media (prefers-reduced-motion: reduce) {
-      .line { animation: none; }
+
+      .line {
+        animation: none;
+      }
+
     }
+
   </style>
 </head>
 
 <body>
+
   <main>
+
+    <!-- Official Client Logo -->
     <img
       class="brand-logo"
       src="/grillaya-logo.png"
       alt="Grillaya – Elevated Flavour"
       width="1800"
       height="1200"
+      fetchpriority="high"
     >
 
     <div class="line" aria-hidden="true"></div>
 
+    <!-- Maintenance Heading -->
     <h1>Under maintenance</h1>
 
+    <!-- Restaurant Information -->
     <p class="msg">
       Our website is under maintenance and will be back soon.
       Dine-in, takeaway and home delivery continue as usual.
       Call us to order or reserve a table.
     </p>
 
-    <a class="call" href="tel:+918086393838">Call 8086 39 3838</a>
+    <!-- Contact Button -->
+    <a class="call" href="tel:+918086393838">
+      Call 8086 39 3838
+    </a>
 
-    <a class="social"
-       href="https://instagram.com/grillaya.in"
-       target="_blank"
-       rel="noopener noreferrer">@grillaya.in on Instagram</a>
+    <!-- Instagram -->
+    <a
+      class="social"
+      href="https://instagram.com/grillaya.in"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      @grillaya.in on Instagram
+    </a>
+
   </main>
 
-  <footer>&copy; 2026 Grillaya. Thodupuzha, Kerala.</footer>
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Grillaya. Thodupuzha, Kerala.
+  </footer>
+
 </body>
 </html>
