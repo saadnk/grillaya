@@ -2,47 +2,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Basic HTML settings -->
+
+  <!-- =================================
+       BASIC HTML SETTINGS
+  ================================== -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-  <!-- Google SEO -->
-  <title>Grillaya – Arabic Restaurant in Thodupuzha, Kerala</title>
+  <meta name="theme-color" content="#000000">
+  <meta name="author" content="Grillaya">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- =================================
+       GOOGLE SEARCH SEO
+  ================================== -->
+
+  <title>Grillaya | Arabic Restaurant in Thodupuzha, Kerala</title>
 
   <meta name="description"
-    content="Grillaya is an Arabic restaurant in Thodupuzha, Kerala. Enjoy delicious mandi, grilled chicken, shawaya and more. Dine-in, takeaway and home delivery. Call 8086 39 3838.">
+    content="Discover Grillaya, an Arabic restaurant in Thodupuzha, Kerala. Enjoy mandi, grilled chicken, shawaya and delicious Arabic cuisine. Dine-in, takeaway and home delivery. Call 8086393838.">
 
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="googlebot" content="index, follow">
 
   <link rel="canonical" href="https://grillaya.in/">
 
-  <!-- Official Grillaya Favicon -->
+  <!-- =================================
+       OFFICIAL GRILLAYA FAVICON
+  ================================== -->
+
   <link rel="icon" type="image/png" sizes="48x48"
-    href="https://grillaya.in/favicon-48.png">
+    href="/favicon-48.png">
 
   <link rel="icon" type="image/png" sizes="96x96"
-    href="https://grillaya.in/favicon-96.png">
+    href="/favicon-96.png">
 
-  <link rel="shortcut icon"
-    href="https://grillaya.in/favicon.ico">
+  <link rel="icon" type="image/x-icon"
+    href="/favicon.ico">
 
   <link rel="apple-touch-icon" sizes="180x180"
-    href="https://grillaya.in/apple-touch-icon.png">
+    href="/apple-touch-icon.png">
 
-  <!-- Browser theme -->
-  <meta name="theme-color" content="#000000">
-  <meta name="author" content="Grillaya">
+  <!-- =================================
+       OPEN GRAPH / SOCIAL SHARING
+  ================================== -->
 
-  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Grillaya">
 
   <meta property="og:title"
-    content="Grillaya – Arabic Restaurant in Thodupuzha, Kerala">
+    content="Grillaya | Arabic Restaurant in Thodupuzha">
 
   <meta property="og:description"
-    content="Experience elevated flavour at Grillaya, Thodupuzha. Dine-in, takeaway and home delivery.">
+    content="Experience elevated flavour at Grillaya, Thodupuzha. Enjoy Arabic cuisine, mandi and grilled specialities.">
 
   <meta property="og:url"
     content="https://grillaya.in/">
@@ -51,26 +63,39 @@
     content="https://grillaya.in/grillaya-social.png">
 
   <meta property="og:image:alt"
-    content="Official Grillaya restaurant logo">
+    content="Official Grillaya logo – Elevated Flavour">
 
-  <!-- Twitter Sharing -->
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
+
   <meta name="twitter:title"
-    content="Grillaya – Arabic Restaurant in Thodupuzha">
+    content="Grillaya | Arabic Restaurant in Thodupuzha">
+
   <meta name="twitter:description"
     content="Experience elevated flavour at Grillaya, Thodupuzha.">
+
   <meta name="twitter:image"
     content="https://grillaya.in/grillaya-social.png">
 
-  <!-- Fonts -->
+  <!-- =================================
+       GOOGLE FONTS
+  ================================== -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="preconnect"
+    href="https://fonts.gstatic.com" crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Montserrat:wght@300;400;500&display=swap"
     rel="stylesheet">
 
-  <!-- Restaurant structured data -->
+  <!-- =================================
+       RESTAURANT STRUCTURED DATA
+  ================================== -->
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -79,7 +104,7 @@
     "url": "https://grillaya.in/",
     "logo": "https://grillaya.in/grillaya-logo.png",
     "image": "https://grillaya.in/grillaya-social.png",
-    "description": "Arabic restaurant in Thodupuzha, Kerala.",
+    "description": "Grillaya is an Arabic restaurant in Thodupuzha, Kerala.",
     "telephone": "+918086393838",
     "servesCuisine": "Arabic",
     "address": {
@@ -94,7 +119,10 @@
   }
   </script>
 
-  <!-- Website Styles -->
+  <!-- =================================
+       WEBSITE CSS
+  ================================== -->
+
   <style>
 
     :root {
@@ -111,9 +139,9 @@
       box-sizing: border-box;
     }
 
-    html,
-    body {
+    html {
       min-height: 100%;
+      background: var(--bg);
     }
 
     body {
@@ -152,7 +180,7 @@
       max-width: 460px;
     }
 
-    /* Official Grillaya Logo */
+    /* OFFICIAL GRILLAYA LOGO */
 
     .brand-logo {
       display: block;
@@ -163,7 +191,7 @@
       margin: 0 auto;
     }
 
-    /* Decorative Line */
+    /* DECORATIVE GOLD LINE */
 
     .line {
       height: 1px;
@@ -180,6 +208,7 @@
     }
 
     @keyframes draw {
+
       from {
         transform: scaleX(0);
         opacity: 0;
@@ -189,9 +218,10 @@
         transform: scaleX(1);
         opacity: 1;
       }
+
     }
 
-    /* Heading */
+    /* MAIN HEADING */
 
     h1 {
       font-family: 'Cinzel', serif;
@@ -204,9 +234,9 @@
       margin-bottom: 16px;
     }
 
-    /* Description */
+    /* DESCRIPTION */
 
-    p.msg {
+    .msg {
       font-size: .92rem;
       line-height: 1.85;
 
@@ -219,7 +249,7 @@
       margin: 0 auto;
     }
 
-    /* Call Button */
+    /* CALL BUTTON */
 
     .call {
       display: inline-block;
@@ -252,7 +282,7 @@
         0 10px 30px rgba(201,164,92,.25);
     }
 
-    /* Instagram */
+    /* INSTAGRAM LINK */
 
     .social {
       display: block;
@@ -282,14 +312,14 @@
       border-color: var(--line);
     }
 
-    /* Accessibility */
+    /* ACCESSIBILITY */
 
     a:focus-visible {
       outline: 2px solid var(--gold);
       outline-offset: 4px;
     }
 
-    /* Footer */
+    /* FOOTER */
 
     footer {
       margin-top: 58px;
@@ -302,7 +332,7 @@
       line-height: 1.8;
     }
 
-    /* Mobile */
+    /* MOBILE RESPONSIVENESS */
 
     @media (max-width: 380px) {
 
@@ -310,9 +340,13 @@
         padding: 15px 30px;
       }
 
+      h1 {
+        font-size: 1.3rem;
+      }
+
     }
 
-    /* Reduced Motion */
+    /* REDUCED MOTION */
 
     @media (prefers-reduced-motion: reduce) {
 
@@ -323,13 +357,19 @@
     }
 
   </style>
+
 </head>
 
 <body>
 
+  <!-- =================================
+       MAIN MAINTENANCE CONTENT
+  ================================== -->
+
   <main>
 
     <!-- Official Client Logo -->
+
     <img
       class="brand-logo"
       src="/grillaya-logo.png"
@@ -339,12 +379,16 @@
       fetchpriority="high"
     >
 
+    <!-- Decorative Line -->
+
     <div class="line" aria-hidden="true"></div>
 
-    <!-- Maintenance Heading -->
+    <!-- Heading -->
+
     <h1>Under maintenance</h1>
 
     <!-- Restaurant Information -->
+
     <p class="msg">
       Our website is under maintenance and will be back soon.
       Dine-in, takeaway and home delivery continue as usual.
@@ -352,11 +396,17 @@
     </p>
 
     <!-- Contact Button -->
-    <a class="call" href="tel:+918086393838">
+
+    <a
+      class="call"
+      href="tel:+918086393838"
+      aria-label="Call Grillaya at 8086 39 3838"
+    >
       Call 8086 39 3838
     </a>
 
     <!-- Instagram -->
+
     <a
       class="social"
       href="https://instagram.com/grillaya.in"
@@ -368,7 +418,10 @@
 
   </main>
 
-  <!-- Footer -->
+  <!-- =================================
+       FOOTER
+  ================================== -->
+
   <footer>
     &copy; 2026 Grillaya. Thodupuzha, Kerala.
   </footer>
